@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Spotify</title>
+</head>
+
+<body>
+    <div class="header">
+        <div class="searchsection">
+            <img id="hamburger" src="img/hamburger.svg" alt="menu">
+            <img src="img/home.svg" alt="home">
+            <div class="searchbar">
+                <img src="img/search.svg" alt="search">
+                <input type="text" placeholder="What do you want to play?">
+            </div>
+        </div>
+        <div class="buttons">
+            <button id="signup">Sign up</button>
+            <button id="login">Log in</button>
+        </div>
+    </div>
+    <main>
+        <div class="left">
+            <div class="library">
+                <h4>Your Songs</h4>
+                <img id="closebt" src="img/close.svg" alt="close">
+            </div>
+            <div class="musiccards"> </div>
+        </div>
+        <div class="right">
+            <h4>Playlist</h4>
+            <div class="cards"></div>
+            <div class="songplay">
+                <div class="controls">
+                    <div class="songname"> </div>
+                    <div class="songbuttons">
+                        <img class="prev" src="img/previous.svg" alt="previous">
+                        <img class="stat" src="img/play.svg" alt="play">
+                        <img class="next" src="img/next.svg" alt="next">
+                    </div>
+                    <div class="duration">
+                        <p id="duration"></p>
+                        <img id="volicon" src="img/highvol.svg" alt="volume">
+                        <input type="range" id="volume">
+                    </div>
+                </div>
+                <div class="seekbar">
+                    <div class="circle"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
